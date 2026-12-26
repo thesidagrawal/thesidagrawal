@@ -6,4 +6,4 @@ Outside work I build production apps with Next.js, TypeScript and Postgres, and 
 
 Most of my professional work is in private company repositories. The pinned projects are what I can show.
 
-[Website](https://sidchiku9.github.io) · [LinkedIn](https://www.linkedin.com/in/sidchiku9/)
+[Website](https://thesidagrawal.github.io) · [LinkedIn](https://www.linkedin.com/in/sidchiku9/)
